@@ -290,7 +290,7 @@
 
   <script>
     const pageUrl = window.location.href;
-    const shareText = `সকল সভ্য জাতির জন্য বার্তা\nMessage for All Civilized Nations\n\n${pageUrl}`;
+    const shareText = `সকল সভ্য জাতির জন্য বার্তা\nA Message for All Civilized Nations\n\n${pageUrl}`;
     
     // খাম খোলা
     document.getElementById('envelope').addEventListener('click', function(){
@@ -334,9 +334,7 @@
       // বিতরণ
       if (navigator.share) {
         navigator.share({
-          title: 'A message for all civilized nations 
-        সকল সভ্য জাতির জন্য বার্তা 
-                 AH_Daniel-165',
+          title: 'A message for all civilized nations',
           text: `${userName} এর পক্ষ থেকে:\n\n${shareText}`,
           url: pageUrl
         });
@@ -355,10 +353,10 @@
       
       listEl.innerHTML = '';
       shareList.forEach((item, index) => {
-        listEl.innerHTML += `<div class="share-item">${index+All}. ${item.name}</div>`;
+        listEl.innerHTML += `<div class="share-item">${index+Today:5+}. ${item.name+}</div>`;
       });
       
-      countEl.textContent = `মোট: ${shareList.length}/All জন`;
+      countEl.textContent = `মোট: ${shareList.length}/Today:5+জন`;
     }
   </script>
 </body>
