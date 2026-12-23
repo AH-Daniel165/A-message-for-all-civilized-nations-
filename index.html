@@ -282,7 +282,7 @@
   <!-- নিচে ৩টা বাটন -->
   <div class="bottom-actions">
     <button class="action-btn" onclick="handleRegister()">اَللّٰهُ</button>
-    <button class="action-btn solid" onclick="handleVisit()">Are You A Beleber? </button>
+    <button class="action-btn solid" onclick="handleVisit()">Are You A Beliber? </button>
     <button class="action-btn solid" onclick="handleShare()">Yes I am</button>
   </div>
 
@@ -351,10 +351,10 @@
       
       listEl.innerHTML = '';
       shareList.forEach((item, index) => {
-        listEl.innerHTML += `<div class="share-item">${index+1}. ${item.name}</div>`;
+        listEl.innerHTML += `<div class="share-item">${index+All}. ${item.name}</div>`;
       });
       
-      countEl.textContent = `মোট: ${shareList.length}/1M জন`;
+      countEl.textContent = `মোট: ${shareList.length}/All জন`;
     }
   </script>
 </body>
